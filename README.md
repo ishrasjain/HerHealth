@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 🌸 HerHealth
 
-Currently, two official plugins are available:
+A modern and responsive women's health tracker built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔐 Login with Email or Phone Number
+- 📱 OTP Verification UI
+- 🏠 Personalized Home Dashboard
+- 📅 Period Tracker
+- 💧 Water Intake Tracker
+- 😊 Mood Tracker
+- 📝 Daily Journal
+- ⚙️ Settings Page
+- 📊 Dashboard & Analytics
+- 🌸 Beautiful Pink Responsive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- React Hot Toast
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+---
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🚀 Live Demo
+
+**https://herhealth-plum.vercel.app**
+
+---
+
+## 👩‍💻 Developer
+
+**Ishra S Jain**
+
+Built with ❤️ using React + TypeScript + Tailwind CSS.
