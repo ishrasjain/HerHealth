@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="screenshots/banner.png" width="100%" />
+</p>
+
 # 🌸 HerHealth
 
 A modern and responsive women's health tracker built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
@@ -32,6 +36,25 @@ A modern and responsive women's health tracker built with **React**, **TypeScrip
 ## 🚀 Live Demo
 
 **https://herhealth-plum.vercel.app**
+
+
+## 📸 Screenshots
+
+### Login Page
+
+![Login Page](screenshots/login.png)
+
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Period Tracker
+
+![Period Tracker](screenshots/tracker.png)
 
 ---
 
